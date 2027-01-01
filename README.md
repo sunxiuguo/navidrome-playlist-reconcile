@@ -4,6 +4,8 @@
 
 [The original report](https://github.com/navidrome/navidrome/issues/6847) describes curated playlist edits lost after a rescan/upgrade. The maintainer explained that an old backup is necessary to recover those edits; Navidrome 0.65 helps prevent later overwrites but cannot reconstruct already-lost data. Navidrome already has native playlist import and export; this tool adds **comparison, conservative path checks, recovery copy preparation and post-import verification**, not another exporter or a database restoration tool.
 
+**New to the tool?** [Try the five-minute, compare-only example](QUICKSTART.md) with fictional playlists and no server or music files.
+
 ## Scope / safety
 
 - Requires an older **native Extended M3U export** containing the prior edits and a current native export. Without preserved old data, there is nothing to recover.
